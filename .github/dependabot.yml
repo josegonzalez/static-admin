@@ -19,6 +19,12 @@ updates:
       editorjs:
         patterns:
           - "@editorjs/*"
+      radix:
+        patterns:
+          - "@radix-ui/*"
+      lucide:
+        patterns:
+          - "lucide-*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
